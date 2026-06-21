@@ -1,0 +1,6 @@
+{
+  "name": "RSI Wonosobo Home",
+  "description": "Halaman utama resmi Rumah Sakit Islam Wonosobo dengan pendaftaran online, berita kesehatan, sejarah, dan informasi kontak lengkap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
